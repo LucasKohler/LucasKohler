@@ -60,7 +60,7 @@ Production work spans **ASP.NET Core**, **Angular**, **React**, **Next.js**, **B
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/card-portfolio-light.svg" />
-      <img alt="Portfolio Platform — Recruiter Mode and Dracula Craft UI" src="assets/card-portfolio-dark.svg" width="436" />
+      <img alt="Portfolio Platform — Recruiter Mode and Dracula Craft UI" src="assets/card-portfolio-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
@@ -70,14 +70,14 @@ Production work spans **ASP.NET Core**, **Angular**, **React**, **Next.js**, **B
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-instscreen-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/card-instscreen-light.svg" />
-      <img alt="InstScreen Reforged — encrypted P2P screen, audio and voice sharing" src="assets/card-instscreen-dark.svg" width="436" />
+      <img alt="InstScreen Reforged — encrypted P2P screen, audio and voice sharing" src="assets/card-instscreen-dark.svg" width="49%" />
     </picture>
   </a>
   <a href="https://github.com/LucasKohler/futebol-atamporal">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-futebol-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/card-futebol-light.svg" />
-      <img alt="Futebol Atemporal — weekly football manager" src="assets/card-futebol-dark.svg" width="436" />
+      <img alt="Futebol Atemporal — weekly football manager" src="assets/card-futebol-dark.svg" width="49%" />
     </picture>
   </a>
 </p>
