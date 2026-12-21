@@ -63,13 +63,6 @@ Production work spans **ASP.NET Core**, **Angular**, **React**, **Next.js**, **B
       <img alt="Portfolio Platform — Recruiter Mode and Dracula Craft UI" src="assets/card-portfolio-dark.svg" width="436" />
     </picture>
   </a>
-  <a href="https://github.com/LucasKohler/polyarch-orders">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-polyarch-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-polyarch-light.svg" />
-      <img alt="PolyArch Orders — polyglot event-driven microservices lab" src="assets/card-polyarch-dark.svg" width="436" />
-    </picture>
-  </a>
 </p>
 
 <p align="center">
