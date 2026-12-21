@@ -82,32 +82,6 @@ Production work spans **ASP.NET Core**, **Angular**, **React**, **Next.js**, **B
   </a>
 </p>
 
-<p align="center"><strong>More Public Labs</strong></p>
-
-<p align="center">
-  <a href="https://github.com/LucasKohler/Siena-app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/lab-siena-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/lab-siena-light.svg" />
-      <img alt="Siena Voleibol" src="assets/lab-siena-dark.svg" height="34" />
-    </picture>
-  </a>
-  <a href="https://github.com/LucasKohler/IA-para-devs-rocketseat">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/lab-ai-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/lab-ai-light.svg" />
-      <img alt="AI for Devs — RAG and Agents" src="assets/lab-ai-dark.svg" height="34" />
-    </picture>
-  </a>
-  <a href="https://github.com/LucasKohler/full-cycle">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/lab-fullcycle-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/lab-fullcycle-light.svg" />
-      <img alt="FullCycle — Go and Architecture" src="assets/lab-fullcycle-dark.svg" height="34" />
-    </picture>
-  </a>
-</p>
-
 ## Engineering Stack
 
 <p align="center">
