@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Lucas Kohler Marques — Senior Software Engineer">
+  <title>Lucas Kohler Marques — Senior Software Engineer</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .grid-drift { animation: drift 36s linear infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .blink { animation: blink 1.15s steps(1) infinite; }
+    .shimmer { animation: shimmer 7s ease-in-out infinite; }
+    .float-a { animation: floaty 8s ease-in-out infinite; }
+    .float-b { animation: floaty 9.5s ease-in-out infinite reverse; }
+    .wave { animation: wave 6s linear infinite; }
+    @keyframes drift {
+      from { transform: translate(0, 0); }
+      to { transform: translate(-28px, -28px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes shimmer {
+      0%, 100% { opacity: 0.18; }
+      50% { opacity: 0.42; }
+    }
+    @keyframes floaty {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes wave {
+      from { transform: translateX(0); }
+      to { transform: translateX(-120px); }
+    }
+    
+  </style>
+  <defs>
+    <pattern id="grid-hero-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#dde2ee" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="fade-hero-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#db2777" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="rule-hero-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#7c3aed" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#0284c7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-hero-light">
+      <rect x="1" y="1" width="898" height="278" rx="16"/>
+    </clipPath>
+  </defs>
+  <rect width="900" height="280" rx="16" fill="#f8f9fc"/>
+  <g clip-path="url(#clip-hero-light)">
+    <rect class="grid-drift" x="-28" y="-28" width="980" height="360" fill="url(#grid-hero-light)" opacity="0.55"/>
+    <rect width="900" height="280" fill="url(#fade-hero-light)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="279" rx="16" fill="none" stroke="#dde2ee"/>
+  <path d="M18 18 h10 M18 18 v0" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.7"/>
+  <path d="M18 18 h0 M18 18 v10" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.7"/>
+  <path d="M882 18 h-10 M882 18 v0" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.7"/>
+  <path d="M882 18 h0 M882 18 v10" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.7"/>
+  <path d="M18 262 h10 M18 262 v0" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.7"/>
+  <path d="M18 262 h0 M18 262 v-10" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.7"/>
+  <path d="M882 262 h-10 M882 262 v0" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.7"/>
+  <path d="M882 262 h0 M882 262 v-10" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.7"/>
+  <text class="mono" x="40" y="52" fill="#7c3aed" font-size="11" letter-spacing="1.6">SENIOR SOFTWARE ENGINEER  ·  RIO DE JANEIRO, BR</text>
+  <text class="sans" x="40" y="100" fill="#181b28" font-size="34" font-weight="700">Lucas Kohler Marques</text>
+  <rect class="blink" x="422" y="78" width="2.2" height="26" fill="#db2777"/>
+  <text class="sans" x="40" y="132" fill="#525a75" font-size="14.5">Fullstack .NET  ·  Software Architecture  ·  AI-Assisted Engineering</text>
+  <rect x="40" y="150" width="430" height="1" fill="url(#rule-hero-light)"/>
+  <rect x="40" y="168" width="148" height="30" rx="15" fill="#f1f3f9" stroke="#dde2ee"/>
+  <circle class="pulse" cx="58" cy="183" r="4.2" fill="#059669"/>
+  <text class="sans" x="70" y="188" fill="#181b28" font-size="12.5" font-weight="600">Open to remote</text>
+  <text class="mono" x="40" y="226" fill="#6b7390" font-size="11">5+ years  ·  mission-critical systems  ·  architecture track</text>
+  <text class="mono" x="40" y="248" fill="#525a75" font-size="11">C# / .NET   Angular   React   Kubernetes   AWS</text>
+  <rect x="508" y="22" width="370" height="236" rx="14" fill="#ffffff" stroke="#dde2ee"/>
+  <rect class="shimmer" x="508" y="22" width="370" height="236" rx="14" fill="none" stroke="#7c3aed" stroke-opacity="0.55"/>
+  <text class="mono" x="526" y="46" fill="#0284c7" font-size="10" letter-spacing="1.4">ARCHITECTURE  ·  AGENT PIPELINE</text>
+  <circle class="pulse" cx="832" cy="42" r="3.4" fill="#059669"/>
+  <text class="mono" x="842" y="46" fill="#059669" font-size="10">LIVE</text>
+  <path id="pipe-hero-light" d="M538 70 V198" fill="none" stroke="#dde2ee" stroke-width="2"/>
+  <path d="M538 70 V198" fill="none" stroke="#7c3aed" stroke-width="1.2" opacity="0.55"/>
+  <circle cx="538" cy="70" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+  <circle cx="538" cy="70" r="2.1" fill="#7c3aed"/>
+  <rect x="556" y="58" width="196" height="24" rx="7" fill="#f1f3f9" stroke="#dde2ee"/>
+  <text class="mono" x="566" y="74" fill="#7c3aed" font-size="10">01</text>
+  <text class="sans" x="590" y="74.5" fill="#181b28" font-size="12" font-weight="650">SPEC</text>
+  <text class="mono" x="742" y="74" fill="#6b7390" font-size="10" text-anchor="end">contract</text>
+  <circle cx="538" cy="102" r="5.5" fill="#ffffff" stroke="#db2777" stroke-width="1.6"/>
+  <circle cx="538" cy="102" r="2.1" fill="#db2777"/>
+  <rect x="556" y="90" width="196" height="24" rx="7" fill="#f1f3f9" stroke="#dde2ee"/>
+  <text class="mono" x="566" y="106" fill="#db2777" font-size="10">02</text>
+  <text class="sans" x="590" y="106.5" fill="#181b28" font-size="12" font-weight="650">ARCHITECT</text>
+  <text class="mono" x="742" y="106" fill="#6b7390" font-size="10" text-anchor="end">shape</text>
+  <circle cx="538" cy="134" r="5.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="538" cy="134" r="2.1" fill="#0284c7"/>
+  <rect x="556" y="122" width="196" height="24" rx="7" fill="#f1f3f9" stroke="#dde2ee"/>
+  <text class="mono" x="566" y="138" fill="#0284c7" font-size="10">03</text>
+  <text class="sans" x="590" y="138.5" fill="#181b28" font-size="12" font-weight="650">BUILD</text>
+  <text class="mono" x="742" y="138" fill="#6b7390" font-size="10" text-anchor="end">agents</text>
+  <circle cx="538" cy="166" r="5.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="538" cy="166" r="2.1" fill="#d97706"/>
+  <rect x="556" y="154" width="196" height="24" rx="7" fill="#f1f3f9" stroke="#dde2ee"/>
+  <text class="mono" x="566" y="170" fill="#d97706" font-size="10">04</text>
+  <text class="sans" x="590" y="170.5" fill="#181b28" font-size="12" font-weight="650">VERIFY</text>
+  <text class="mono" x="742" y="170" fill="#6b7390" font-size="10" text-anchor="end">gates</text>
+  <circle cx="538" cy="198" r="5.5" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+  <circle cx="538" cy="198" r="2.1" fill="#059669"/>
+  <rect x="556" y="186" width="196" height="24" rx="7" fill="#f1f3f9" stroke="#dde2ee"/>
+  <text class="mono" x="566" y="202" fill="#059669" font-size="10">05</text>
+  <text class="sans" x="590" y="202.5" fill="#181b28" font-size="12" font-weight="650">SHIP</text>
+  <text class="mono" x="742" y="202" fill="#6b7390" font-size="10" text-anchor="end">observe</text>
+  <circle r="3.4" fill="#0284c7">
+    <animateMotion dur="4.8s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#pipe-hero-light" xlink:href="#pipe-hero-light"/>
+    </animateMotion>
+  </circle>
+  <circle r="2.4" fill="#db2777" opacity="0.9">
+    <animateMotion dur="4.8s" begin="1.6s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#pipe-hero-light" xlink:href="#pipe-hero-light"/>
+    </animateMotion>
+  </circle>
+  <text class="mono float-a" x="526" y="244" fill="#525a75" font-size="10">C#/.NET  ·  K8s  ·  AWS  ·  Agents</text>
+</svg>
