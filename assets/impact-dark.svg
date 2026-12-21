@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 155" width="900" height="155" role="img" aria-label="Engineering impact metrics">
+  <title>Engineering impact metrics</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .grid-drift { animation: drift 36s linear infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .blink { animation: blink 1.15s steps(1) infinite; }
+    .shimmer { animation: shimmer 7s ease-in-out infinite; }
+    .float-a { animation: floaty 8s ease-in-out infinite; }
+    .float-b { animation: floaty 9.5s ease-in-out infinite reverse; }
+    .wave { animation: wave 6s linear infinite; }
+    @keyframes drift {
+      from { transform: translate(0, 0); }
+      to { transform: translate(-28px, -28px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes shimmer {
+      0%, 100% { opacity: 0.18; }
+      50% { opacity: 0.42; }
+    }
+    @keyframes floaty {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes wave {
+      from { transform: translateX(0); }
+      to { transform: translateX(-120px); }
+    }
+    
+  </style>
+  <defs>
+    <pattern id="grid-impact-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#2a2f45" stroke-width="0.7" opacity="0.4"/>
+    </pattern>
+    <clipPath id="clip-impact-dark"><rect x="1" y="1" width="898" height="153" rx="16"/></clipPath>
+  </defs>
+  <rect width="900" height="155" rx="16" fill="#0d0e14"/>
+  <g clip-path="url(#clip-impact-dark)"><rect class="grid-drift" x="-28" y="-28" width="980" height="220" fill="url(#grid-impact-dark)" opacity="0.35"/></g>
+  <rect x="0.5" y="0.5" width="899" height="154" rx="16" fill="none" stroke="#2a2f45"/>
+  <rect x="12" y="12" width="214" height="131" rx="12" fill="#131622" stroke="#2a2f45"/>
+  <rect x="12" y="12" width="3.5" height="131" rx="1.5" fill="#bd93f9"/>
+  <text class="sans" x="28" y="50" fill="#bd93f9" font-size="28" font-weight="750">2×</text>
+  <text class="sans" x="28" y="72" fill="#f8f8f2" font-size="13" font-weight="650">Delivery Velocity</text>
+  <text class="sans" x="28" y="92" fill="#a6adc8" font-size="11">Multi-model AI harness and</text>
+  <text class="sans" x="28" y="107" fill="#a6adc8" font-size="11">spec-driven workflows</text>
+  <text class="mono" x="28" y="130" fill="#6d7594" font-size="10">Financial Sector</text>
+  <rect x="236" y="12" width="214" height="131" rx="12" fill="#131622" stroke="#2a2f45"/>
+  <rect x="236" y="12" width="3.5" height="131" rx="1.5" fill="#8be9fd"/>
+  <text class="sans" x="252" y="50" fill="#8be9fd" font-size="28" font-weight="750">10×</text>
+  <text class="sans" x="252" y="72" fill="#f8f8f2" font-size="13" font-weight="650">Faster APIs</text>
+  <text class="sans" x="252" y="92" fill="#a6adc8" font-size="11">Plus 80% fewer production</text>
+  <text class="sans" x="252" y="107" fill="#a6adc8" font-size="11">incidents</text>
+  <text class="mono" x="252" y="130" fill="#6d7594" font-size="10">Dell Technologies</text>
+  <rect x="460" y="12" width="214" height="131" rx="12" fill="#131622" stroke="#2a2f45"/>
+  <rect x="460" y="12" width="3.5" height="131" rx="1.5" fill="#f1fa8c"/>
+  <text class="sans" x="476" y="50" fill="#f1fa8c" font-size="28" font-weight="750">50%</text>
+  <text class="sans" x="476" y="72" fill="#f8f8f2" font-size="13" font-weight="650">Faster MTTR</text>
+  <text class="sans" x="476" y="92" fill="#a6adc8" font-size="11">Critical incident resolution</text>
+  <text class="sans" x="476" y="107" fill="#a6adc8" font-size="11">on K8s / AWS</text>
+  <text class="mono" x="476" y="130" fill="#6d7594" font-size="10">Enterprise &amp; Finance</text>
+  <rect x="684" y="12" width="214" height="131" rx="12" fill="#131622" stroke="#2a2f45"/>
+  <rect x="684" y="12" width="3.5" height="131" rx="1.5" fill="#ff79c6"/>
+  <text class="sans" x="700" y="50" fill="#ff79c6" font-size="28" font-weight="750">100M+</text>
+  <text class="sans" x="700" y="72" fill="#f8f8f2" font-size="13" font-weight="650">Records</text>
+  <text class="sans" x="700" y="92" fill="#a6adc8" font-size="11">MongoDB → SQL Server and 3×</text>
+  <text class="sans" x="700" y="107" fill="#a6adc8" font-size="11">faster screens</text>
+  <text class="mono" x="700" y="130" fill="#6d7594" font-size="10">Plannera</text>
+</svg>
