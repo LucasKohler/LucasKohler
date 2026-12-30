@@ -43,6 +43,8 @@ Senior Software Engineer with 5+ years building fullstack systems in **.NET / C#
 
 Production work spans **ASP.NET Core**, **Angular**, **React**, **Next.js**, **Blazor**, **TypeScript**, **SQL Server**, **PostgreSQL**, **MongoDB**, **Redis**, **Kafka**, **RabbitMQ**, **Kubernetes**, **AWS**, **Azure**, and **Docker**. I also lead **AI-assisted engineering**: multi-agent workflows, spec-driven development, MCP, and RAG — with human judgment over architecture, security, and quality.
 
+Beyond code, I work hands-on with **product** and **paid traffic** for a live e-commerce store: pricing and discount rules, profit and margin tracking, cart recovery, **Meta Ads** campaigns, and connecting **GA4** purchases to real orders.
+
 **Go**, **Python**, and **Rust** are study and personal-lab languages, used in public experiments rather than the production core.
 
 <p align="center">
@@ -92,10 +94,21 @@ Production work spans **ASP.NET Core**, **Angular**, **React**, **Next.js**, **B
   </picture>
 </p>
 
+## Product & Paid Traffic
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/growth-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/growth-light.svg" />
+    <img alt="Paid traffic: Meta Ads, sales campaigns, Meta Pixel, product catalog, GA4 attribution, ad spend tracking, CTR and CPC. Product: pricing and discounts, unit economics, product analytics, cart recovery, storefront UX, lifecycle messaging, SEO" src="assets/growth-dark.svg" width="900" />
+  </picture>
+</p>
+
 ## Currently
 
 - Leading AI-assisted delivery on mission-critical financial systems: planning, implementation, independent review, and validation split across specialized agents
 - Automating E2E QA with agents — scenario execution, result checks, and evidence capture
+- Running Meta Ads for an e-commerce store and tracking ad spend and profit in a dashboard I built
 - Studying Software Architecture and distributed systems through public labs in Go, Python, and Rust
 - Preparing for **AWS** and **Anthropic (Claude)** certifications
 
